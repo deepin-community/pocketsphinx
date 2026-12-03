@@ -1,3 +1,12 @@
+pocketsphinx (0.8+5prealpha+1-13deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-142205 (high) - fix: add width specifiers to
+    sscanf calls   Upstream:
+    https://github.com/cmusphinx/pocketsphinx/commit/2a3c03788a9973eff54
+    8664334fb781e9f4ad4a5
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 03 Dec 2026 08:17:22 +0800
+
 pocketsphinx (0.8+5prealpha+1-13deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
