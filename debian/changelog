@@ -1,9 +1,9 @@
 pocketsphinx (0.8+5prealpha+1-13deepin2) unstable; urgency=medium
 
-  * fix(cve): CVE-2026-142205 (high) - fix: add width specifiers to
-    sscanf calls   Upstream:
-    https://github.com/cmusphinx/pocketsphinx/commit/2a3c03788a9973eff54
-    8664334fb781e9f4ad4a5
+  * fix(cve): CVE-2026-142205 - validate counts and indices in the
+    acoustic model loaders (bin_mdef_read, read_mixw,
+    gauden_param_read), closing heap buffer overflows from corrupt
+    model files.
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 03 Dec 2026 08:17:22 +0800
 
