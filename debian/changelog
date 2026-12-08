@@ -1,9 +1,10 @@
 pocketsphinx (0.8+5prealpha+1-13deepin2) unstable; urgency=medium
 
   * fix(cve): CVE-2026-142205 - validate counts and indices in the
-    acoustic model loaders (bin_mdef_read, read_mixw,
-    gauden_param_read), closing heap buffer overflows from corrupt
-    model files.
+    acoustic model loaders shipped in this package (bin_mdef_read,
+    read_mixw, gauden_param_read), closing heap buffer overflows from
+    corrupt model files.  The remaining CVE loaders (feat_read_lda,
+    ngrams_raw_read_dmp) live in the sphinxbase source package.
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 03 Dec 2026 08:17:22 +0800
 
